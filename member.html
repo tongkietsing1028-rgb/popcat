@@ -10,16 +10,39 @@
 <body>
 <header></header>
 <main>
-<div class="title"><h1 id="name"></h1><p id="role"></p></div>
-<section><div class="wrap">
-  <div class="card todo center"><h2>No information</h2><p>This member has not added any information yet.</p></div>
-</div></section>
+<div class="title big"><h1 id="role"></h1><p class="lead" id="name"></p></div>
+<section><div class="wrap" id="content"></div></section>
 </main>
 <footer></footer>
 <script src="common.js"></script>
 <script>
-const me=MEMBERS.find(m=>m[0]===new URLSearchParams(location.search).get("m"))||MEMBERS[0];
-document.querySelector("#name").textContent=me[1];document.querySelector("#role").textContent=me[2];document.title=me[1]+" | POPCAT";
+/* Profiles: add a member here when their information is ready. Members not listed show "No information". */
+const PROFILES={
+ tong:{
+  photo:'img/team-tong.jpg',
+  paras:[
+   "Hello everyone! I’m Tong Kiet Sing (BI25110310), the Operations Manager of POPCAT.",
+   "I am responsible for managing POPCAT’s daily operations, ensuring that everything runs smoothly from product preparation to delivery. My responsibilities include monitoring stock levels, managing popcorn packaging, handling customer orders, and coordinating deliveries.",
+   "I also pay close attention to product quality, making sure that every pack of caramel popcorn and random cat keychain is properly prepared before reaching our customers. I work closely with the team to ensure that every order is accurate and delivered on time.",
+   "I believe that good organisation, teamwork, and attention to detail are essential to providing a great customer experience. My goal is to keep our operations efficient while making sure every customer enjoys the little surprise that POPCAT brings.",
+   "Together, we aim to make every snack break more exciting with POPCAT – “A Little Snack, A Random Surprise!”"
+  ],
+  link:'https://canva.link/51plvi28w24ceno'
+ }
+};
+const id=new URLSearchParams(location.search).get("m");
+const me=MEMBERS.find(m=>m[0]===id)||MEMBERS[0];
+const p=PROFILES[me[0]];
+document.querySelector("#role").textContent=me[2];
+document.querySelector("#name").textContent=me[1];
+document.title=me[1]+" | POPCAT";
+const box=document.querySelector("#content");
+if(!p){
+  box.innerHTML='<div class="card todo center"><h2>No information</h2><p>This member has not added any information yet.</p></div>';
+}else{
+  const text=p.paras.map((t,i)=>i===0?`<p class="greet">${t}</p>`:`<p>${t}</p>`).join('');
+  box.innerHTML=`<div class="split profile"><img class="photo" src="${p.photo}" alt="${me[1]}"><div>${text}<p class="more-link">For a detailed overview of my achievements, click <a class="btn" href="${p.link}" target="_blank" rel="noopener">HERE</a></p></div></div>`;
+}
 </script>
 </body>
 </html>
