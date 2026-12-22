@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About us | POPCAT</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header></header>
+<main>
+<div class="title"><h1>About us</h1></div>
+<section><div class="wrap">
+  <h2>Our business</h2>
+  <p>POPCAT is a food and beverage project by Section 3, Group 2 for UW00302 Fundamentals of Entrepreneurial Acculturation at Universiti Malaysia Sabah. Lecturer: Dr Dyana Chang.</p>
+  <div class="grid">
+    <div class="card"><h3>Problem</h3>Students want affordable, enjoyable moments of happiness.</div>
+    <div class="card"><h3>Solution</h3>Popcorn plus a random cat keychain: a snack with a small blind box.</div>
+  </div>
+</div></section>
+<section class="alt" id="model"><div class="wrap">
+  <h2>Business model canvas</h2>
+  <p>Proposed model. Suppliers and partners are not yet secured.</p>
+  <div class="grid">
+    <div class="card"><h3>Key partners</h3><ul><li>Suppliers</li><li>Online seller</li><li>Informal delivery</li><li>Campus event organizers</li></ul></div>
+    <div class="card"><h3>Key activities</h3><ul><li>Packaging</li><li>Orders and delivery</li><li>Content creation</li><li>Inventory and quality control</li></ul></div>
+    <div class="card"><h3>Key resources</h3><ul><li>Students' time and labour</li><li>Campus events</li><li>Physical inventory</li><li>Digital assets</li></ul></div>
+    <div class="card hot"><h3>Value proposition</h3><ul><li>20 collectible random cat keychains</li><li>Affordable popcorn combos for student budgets</li></ul></div>
+    <div class="card"><h3>Customer relationships</h3><ul><li>Stamp card</li><li>Special event offers</li><li>Responsive feedback</li><li>Free delivery (selected areas)</li></ul></div>
+    <div class="card"><h3>Channels</h3><ul><li>Website</li><li>Instagram, TikTok, WhatsApp</li><li>Pop-up stall</li></ul></div>
+    <div class="card"><h3>Customer segments</h3><ul><li>UMS students</li><li>Kota Kinabalu residents</li><li>Campus event attendees</li></ul></div>
+    <div class="card"><h3>Cost structure</h3><ul><li>Popcorn and supplier delivery</li><li>Keychains and supplier delivery</li><li>Packaging</li><li>Wastage</li></ul></div>
+    <div class="card"><h3>Revenue streams</h3><ul><li>Popcorn and keychain bundles</li><li>Event and WhatsApp sales</li><li>Target: RM900 in about 2 months</li></ul></div>
+  </div>
+</div></section>
+<section id="team"><div class="wrap"><h2>Our team</h2><div class="grid" id="list"></div></div></section>
+</main>
+<footer></footer>
+<script src="common.js"></script>
+<script>document.querySelector("#list").innerHTML=MEMBERS.map(m=>`<a class="card" href="member.html?m=${m[0]}"><h3>${m[1]}</h3>${m[2]}</a>`).join("")</script>
+</body>
+</html>

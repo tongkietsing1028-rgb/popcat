@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our team | POPCAT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header></header>
+<main>
+<div class="title big"><h1>Our team</h1><p class="lead">The six people behind POPCAT: Section 3, Group 2.</p></div>
+<div id="team"></div>
+</main>
+<footer></footer>
+<script src="common.js"></script>
+<script>
+// key: [short name, curve label, student ID, photo focus, description]
+const INFO={
+ gabriel:['Gabriel','Chief Executive Officer','BI25110291','50% 30%','Leads POPCAT, sets the direction of the business and keeps every part of the team working towards the same goal.'],
+ tong:['Kiet Sing','Operation Director','BI25110310','50% 30%','Looks after daily operations: stock, packaging, orders and delivery, with an eye on quality.'],
+ kasi:['Kasi','Secretary','BI25110366','50% 12%','Keeps the team organised with meeting records, schedules and project documents.'],
+ ayu:['Ayu','Treasurer','BI25110422','50% 50%','Manages the money: records sales and costs and prepares the financial reports.'],
+ syuhadah:['Syuhadah','Marketing & Social Media','BI25110479','50% 40%','Leads marketing and social media, planning promotions on Instagram, TikTok and WhatsApp.'],
+ nordiana:['Nordiana','Vice Marketing & Social Media','BI25110478','50% 45%','Supports marketing by creating content, replying to customers and helping at events.']
+};
+const who=k=>MEMBERS.find(m=>m[0]===k);
+const poster=k=>{const [n,label,,pos]=INFO[k];return `<a class="poster" href="member.html?m=${k}"><svg viewBox="0 0 320 74" aria-hidden="true"><path id="c-${k}" d="M10 70Q160 0 310 70" fill="none"/><text text-anchor="middle"><textPath href="#c-${k}" startOffset="50%" ${label.length>18?'textLength="290" lengthAdjust="spacingAndGlyphs"':''}>${label.replace('&','&amp;')}</textPath></text></svg><img class="face" src="img/team-${k}.jpg" alt="${who(k)[1]}" style="object-position:${pos}"><strong>${n}</strong></a>`};
+const full=k=>`<h3>${who(k)[1]} (${INFO[k][2]})</h3>`;
+const lead=`<section><div class="wrap lead-row">${poster('gabriel')}<div><h2 class="role">Chief Executive Officer</h2>${full('gabriel')}<p>${INFO.gabriel[4]}</p></div></div></section>`;
+const group=(title,keys)=>`<div class="heading"><h2>${title}</h2></div><section><div class="wrap pair">${keys.map(k=>`<div class="person">${poster(k)}${full(k)}<p>${INFO[k][4]}</p></div>`).join('')}</div></section>`;
+document.querySelector('#team').innerHTML=lead+group('Operations',['tong'])+group('Secretary &amp; Treasurer',['kasi','ayu'])+group('Media &amp; Marketing',['syuhadah','nordiana']);
+</script>
+</body>
+</html>

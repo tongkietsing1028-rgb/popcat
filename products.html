@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our products | POPCAT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header></header>
+<main>
+<div class="title big"><h1>Our products</h1><p class="lead">Caramel popcorn for your snack break, with a random cat keychain waiting for those who like a surprise.</p></div>
+
+<section><div class="wrap three">
+  <div class="item"><div class="pic"><img src="img/popcorn.png" alt="Caramel popcorn in a clear cup"></div><h3>Caramel Popcorn</h3><p>Ready to eat and priced for student budgets.</p></div>
+  <div class="item"><div class="pic keys"><img src="img/key1.png" alt="Keychain design"><img src="img/key2.png" alt="Keychain design"><img src="img/key3.png" alt="Keychain design"><img src="img/key4.png" alt="Keychain design"></div><h3>Cat Keychains</h3><p>20 designs to collect.</p></div>
+  <div class="item"><div class="pic"><img src="img/logo.png" alt="POPCAT logo"></div><h3>POPCAT Combo</h3><p>Popcorn plus one random keychain.</p></div>
+</div></section>
+
+<div class="heading"><h2>But wait, it gets even better!</h2></div>
+<section><div class="wrap split">
+  <div class="slides">
+    <figure><div class="pic"><img src="img/key1.png" alt="Keychain design 1" style="height:300px"></div></figure>
+    <figure><div class="pic"><img src="img/key2.png" alt="Keychain design 2" style="height:300px"></div></figure>
+    <figure><div class="pic"><img src="img/key3.png" alt="Keychain design 3" style="height:300px"></div></figure>
+    <figure><div class="pic"><img src="img/key4.png" alt="Keychain design 4" style="height:300px"></div></figure>
+    <figure><div class="pic"><img src="img/key5.png" alt="Keychain design 5" style="height:300px"></div></figure>
+    <div class="dots"></div>
+  </div>
+  <div>
+    <h2>Every combo comes with a surprise</h2>
+    <p>Get a random cat keychain with your popcorn combo. You won't know which one until you open it, so swap, share and try to collect them all.</p><br>
+    <p><b>Stamp card:</b> 3 buys earn a free keychain. 5 buys earn a free keychain and popcorn.</p>
+  </div>
+</div></section>
+
+<div class="heading"><h2>PRICE LIST</h2></div>
+<section><div class="wrap three">
+  <div class="item"><h2>Bundles</h2>
+    <p class="row"><span>1 popcorn</span><b>RM 3</b></p>
+    <p class="row"><span>1 popcorn + keychain</span><b>RM 5</b></p>
+    <p class="row"><span>3 popcorn</span><b>RM 7</b></p>
+    <p class="row"><span>3 popcorn + keychain</span><b>RM 9</b></p>
+  </div>
+  <div class="item hot"><h2>Order now!</h2><div class="pic"><img src="img/popcorn.png" alt="Caramel popcorn"></div><b class="num">From RM3</b></div>
+  <div class="item"><h2>Delivery (COD)</h2>
+    <p class="row"><span>KKTPAR</span><b>Free</b></p>
+    <p class="row"><span>1B Tower A/B/C</span><b>Free</b></p>
+    <p class="row"><span>Kingfisher</span><b>Free</b></p>
+    <p class="row"><span>KKTM, KKTF</span><b>RM 1</b></p>
+  </div>
+</div></section>
+
+<div class="heading"><h2>HOW TO ORDER?</h2></div>
+<section><div class="wrap split">
+  <div class="order">
+    <h2>Scan here!</h2>
+    <img src="img/qr.png" alt="QR code to order on WhatsApp">
+    <ol><li>Scan the QR code or click the link</li><li>Tell us your flavour and quantity</li><li>Pay by QR, transfer or cash</li><li>Get your order by COD</li></ol>
+  </div>
+  <div>
+    <p>Order ahead through WhatsApp at 011-37212124. Pick how many you want and where to meet us for delivery.</p><br>
+    <p><a class="btn" href="https://wa.me/601137212124">ORDER HERE</a></p>
+  </div>
+</div></section>
+</main>
+<footer></footer>
+<script src="common.js"></script>
+<script>
+const f=[...document.querySelectorAll(".slides figure")],d=document.querySelector(".dots");
+const show=i=>{f.forEach((x,n)=>x.classList.toggle("on",n===i));[...d.children].forEach((x,n)=>x.classList.toggle("on",n===i))};
+f.forEach((_,i)=>{const b=document.createElement("button");b.ariaLabel="Slide "+(i+1);b.onclick=()=>show(i);d.append(b)});show(0);
+</script>
+</body>
+</html>

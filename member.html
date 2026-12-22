@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal achievements | POPCAT</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header></header>
+<main>
+<div class="title"><h1 id="name"></h1><p id="role"></p></div>
+<section><div class="wrap">
+  <div class="card todo center"><h2>No information</h2><p>This member has not added any information yet.</p></div>
+</div></section>
+</main>
+<footer></footer>
+<script src="common.js"></script>
+<script>
+const me=MEMBERS.find(m=>m[0]===new URLSearchParams(location.search).get("m"))||MEMBERS[0];
+document.querySelector("#name").textContent=me[1];document.querySelector("#role").textContent=me[2];document.title=me[1]+" | POPCAT";
+</script>
+</body>
+</html>
