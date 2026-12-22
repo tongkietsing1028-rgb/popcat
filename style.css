@@ -42,7 +42,7 @@ section{padding:68px 0}
 ul{padding-left:20px}
 footer{background:var(--ink);color:var(--cream);padding:56px 0}
 footer .split{align-items:start}footer .right{text-align:right}
-@media(max-width:760px){.split{grid-template-columns:1fr}.hero{padding:56px 24px}footer .right{text-align:left}.slides .pic{height:300px}.drop div{position:static;display:block;background:none;padding:0 0 0 12px;min-width:0;font-size:14px}}
+@media(max-width:760px){.split{grid-template-columns:1fr}.hero{padding:56px 24px}footer .right{text-align:left}.slides .pic{height:300px}.drop div{position:static;background:none;padding:0 0 0 12px;min-width:0;font-size:14px}}
 .drop .soon{display:block;padding:8px 0;opacity:.45}
 .lead{max-width:40em;margin:12px auto 0;font-size:20px}
 .title.big{padding:88px 24px}.title.big h1{font-size:72px}
@@ -132,3 +132,32 @@ a.poster:hover{transform:translateY(-6px)}
 .shots figure{background:var(--white);border:2px solid var(--ink);border-radius:18px;overflow:hidden}
 .shots img{width:100%}.shots figcaption{padding:12px 14px;text-align:center;font-size:15px;font-weight:600}
 .heading[id]{scroll-margin-top:70px}
+.drop.open div{display:block}
+@media(max-width:760px){
+body{font-size:16px}
+section{padding:44px 0}
+.wrap{padding:0 16px}
+header .wrap{min-height:56px;gap:4px 16px}.brand{font-size:24px}
+nav{gap:0 16px;font-size:15px}
+.title.big{padding:56px 16px}.title.big h1{font-size:40px}.title{padding:40px 16px}.lead{font-size:17px}
+.heading{padding:24px 16px}.heading h2{font-size:26px}
+h2{font-size:26px}.num{font-size:32px}
+.btn{padding:12px 32px}
+.three,.posts,.case,.two,.lead-row,.pair{grid-template-columns:1fr}
+.pair{flex-direction:column;align-items:center;gap:32px}
+.lead-row{gap:32px;justify-items:center}
+.poster,.person{width:100%;max-width:340px}
+.role{font-size:28px}
+.photos{flex-direction:column}.photos .photo{height:auto;width:100%}
+.stats{gap:10px}.card{padding:16px}
+.posts .frame{height:auto}.posts .frame img{height:auto}
+.two table+table{border-left:0;border-top:2px solid var(--ink)}
+.doc{width:auto;max-width:100%;overflow-x:auto;padding:0 8px 20px}
+.xl,.grid-xl{width:100%;font-size:12px}.xl .n{width:auto}
+.sheet{overflow-x:auto}
+.row{flex-wrap:wrap}
+.order img{width:180px}
+.item .pic{height:auto}
+.formula{font-size:17px}
+.lead-row .poster{margin:auto}
+}

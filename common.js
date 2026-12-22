@@ -20,3 +20,4 @@ document.querySelector('footer').innerHTML=`<div class="wrap split"><div><h2>Get
 <div class="right"><h2>Our social media</h2>
 <p>Instagram: <a href="https://www.instagram.com/popcat.apk">@popcat.apk</a></p>
 <p>TikTok: <a href="https://www.tiktok.com/@popcat.apk">@popcat.apk</a></p></div></div>`;
+document.querySelectorAll('.drop button').forEach(b=>b.addEventListener('click',()=>b.parentElement.classList.toggle('open')));
