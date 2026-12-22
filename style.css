@@ -161,3 +161,9 @@ h2{font-size:26px}.num{font-size:32px}
 .formula{font-size:17px}
 .lead-row .poster{margin:auto}
 }
+@media(max-width:760px){
+.drop{position:static}
+.drop div,.drop:hover div,.drop:focus-within div{display:none;background:var(--ink);position:absolute;left:0;right:0;top:100%;padding:8px 16px 14px;min-width:0;border-radius:0;max-height:70vh;overflow:auto;font-size:15px;box-shadow:0 8px 16px rgba(0,0,0,.25)}
+.drop.open div{display:block}
+.drop div a{padding:10px 0}
+}
